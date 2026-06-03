@@ -12,7 +12,7 @@
     "title": "Voice Journal",
     "icon": "./logo.svg"
   },
-  "license": "AGPL-3.0",
+  "license": "MIT",
   "devDependencies": {
     "@logseq/libs": "^0.0.17",
     "typescript": "^5.4.0",
